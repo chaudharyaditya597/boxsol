@@ -1,35 +1,29 @@
 import type { Metadata } from "next";
-import { DM_Sans, Manrope } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
+import Topbar from "@/components/Topbar";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  variable: "--font-dm-sans",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  variable: "--font-manrope",
-  display: "swap",
-});
+const inter = Inter({ subsets: ["latin"], display: "swap" });
+const manrope = Manrope({ subsets: ["latin"], display: "swap", variable: "--font-manrope" });
 
 export const metadata: Metadata = {
-  title: "Boxsol Industries | Your Trusted Partner in Packaging",
+  title: "Boxsol Industries | Engineered to Protect. Built to Perform.",
   description:
-    "Boxsol Industries — advanced plastic wrapping solutions engineered with cutting-edge technology to deliver unmatched durability, superior protection, and sustainable performance.",
+    "Premium stretch film manufacturer and global exporter based in SIDCUL Pantnagar, Uttarakhand, India.",
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${manrope.variable}`}>
+    <html lang="en" className={`${inter.className} ${manrope.variable}`}>
       <body>
+        <Topbar />
         <Navbar />
         <main>{children}</main>
         <Footer />

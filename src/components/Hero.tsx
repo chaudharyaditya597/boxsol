@@ -1,41 +1,36 @@
 export default function Hero() {
   return (
-    <div className="wrap hero">
-      <div>
-        <div className="section-label">
-          <span className="section-eyebrow" style={{ color: "var(--green)" }}>
-            BOXSOL INDUSTRIES · PACKAGING SOLUTIONS
-          </span>
+    <section className="hero" id="home">
+      <div className="wrap hero-grid">
+        <div>
+          <div className="eyebrow">BOXSOL INDUSTRIES · INDIA</div>
+          <h1>
+            ENGINEERED TO <span>PROTECT.</span>
+            <br />BUILT TO PERFORM.
+          </h1>
+          <p>
+            Premium stretch films for dependable load containment, product
+            protection and packaging performance — manufactured in India for
+            customers at home and across international markets.
+          </p>
+          <div className="hero-actions">
+            <a className="btn" href="#products">EXPLORE OUR PRODUCTS ↗</a>
+            <a className="btn outline" href="#contact">TALK TO OUR TEAM</a>
+          </div>
         </div>
-        <h1>
-          Your Trusted<br />Partner in<br />
-          <em>Packaging.</em>
-        </h1>
-        <p className="hero-desc">
-          At Boxsol Industries, we elevate packaging to an entirely new level of
-          strength and reliability. Advanced plastic wrapping solutions engineered
-          with cutting-edge technology to deliver unmatched durability, superior
-          protection, and sustainable performance.
-        </p>
-        <div className="hero-actions">
-          <a className="btn" href="#products">
-            Explore Products ↓
-          </a>
-          <a className="btn-outline" href="#contact">
-            Get a Quote ↗
-          </a>
-        </div>
-      </div>
 
-      <div className="hero-visual">
-        <img
-          src="https://www.sml.at/sites/default/files/styles/imagetext/public/ittc_image/SML_15_051.jpg?itok=xiTLeV6j"
-          alt="Stretch film manufacturing line"
-        />
-        <div className="hero-badge">
-          Advanced Plastic Packaging · Beyond the Norms
+        <div className="visual">
+          <div className="hero-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&auto=format&fit=crop&q=80"
+              alt="Industrial stretch film manufacturing and packaging"
+            />
+            <div className="floatnote">
+              <strong>75 Tons</strong>Monthly manufacturing capacity
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

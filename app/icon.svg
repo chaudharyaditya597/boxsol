@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <clipPath id="bound">
+      <rect width="32" height="32" rx="7"/>
+    </clipPath>
+  </defs>
+  <!-- Navy background -->
+  <rect width="32" height="32" rx="7" fill="#101b2b"/>
+  <!-- Cyan diagonal stripe (clipped to rounded rect) -->
+  <g clip-path="url(#bound)">
+    <rect x="16" y="20" width="26" height="5" fill="#28b8c7" transform="rotate(-45 29 22.5)"/>
+  </g>
+  <!-- White B -->
+  <text
+    x="15"
+    y="22"
+    text-anchor="middle"
+    font-family="Arial Black, Arial, sans-serif"
+    font-weight="900"
+    font-size="19"
+    fill="#ffffff"
+  >B</text>
+</svg>
