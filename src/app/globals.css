@@ -320,6 +320,9 @@ section { padding: 96px 0; }
 footer { background: #040b1f; color: #7a95aa; padding: 32px 0; font-size: 12px; border-top: 1px solid rgba(255,255,255,.07); }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
 footer strong { color: #d0dfe9; }
+.footer-social { display: flex; align-items: center; gap: 14px; }
+.footer-social a { display: flex; align-items: center; gap: 6px; color: #7a95aa; transition: color .18s; font-size: 12px; }
+.footer-social a:hover { color: #f5b800; }
 
 /* ── RESPONSIVE 900px ── */
 @media (max-width: 900px) {
