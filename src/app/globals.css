@@ -346,21 +346,41 @@ footer strong { color: #d0dfe9; }
   .applications, .whygrid { grid-template-columns: 1fr 1fr; }
   .mgmt-grid { grid-template-columns: repeat(2, 1fr); }
   .product-img-banner { height: 220px; }
+  .export-img-wrap { height: 200px; }
+  .capacity-imgs img { height: 100px; }
+  footer .wrap { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .footer-social { flex-wrap: wrap; }
 }
 
 /* ── RESPONSIVE 580px ── */
 @media (max-width: 580px) {
   .wrap { width: min(var(--max), calc(100% - 32px)); }
-  .hero-grid { padding: 70px 0 80px; }
-  .hero p { font-size: 15.5px; }
-  .hero-img-wrap { height: 260px; }
+  .topbar .wrap { font-size: 11px; }
+  .hero-grid { padding: 60px 0 70px; }
+  h1 { font-size: clamp(30px, 9vw, 68px); }
+  .hero p { font-size: 15px; }
+  .hero-img-wrap { height: 220px; }
+  .floatnote { padding: 10px 14px; font-size: 11px; }
+  .floatnote strong { font-size: 20px; }
   .metric { padding: 18px 14px; }
-  .metric strong { font-size: 22px; }
-  section { padding: 70px 0; }
+  .metric strong { font-size: 20px; }
+  section { padding: 60px 0; }
   .productgrid, .qualitygrid, .applications, .whygrid, .faqgrid, .steps { grid-template-columns: 1fr; }
   .checklist, .contactform { grid-template-columns: 1fr; }
   .field.full, .formhint { grid-column: auto; }
   .aboutpanel { padding: 24px; }
   .mgmt-grid { grid-template-columns: 1fr; }
   .capgrid { gap: 36px; }
+  .capacity { padding: 28px; }
+  .capacity .num { font-size: clamp(40px, 12vw, 72px); }
+  .capacity-imgs { grid-template-columns: 1fr; }
+  .capacity-imgs img { height: 160px; }
+  .product-img-banner { height: 160px; }
+  .export-img-wrap { height: 160px; }
+  .metricgrid { grid-template-columns: 1fr 1fr; }
+  .exportgrid { gap: 30px; }
+  .contactgrid { gap: 30px; }
+  .contactinfo { padding: 26px; }
+  .faqgrid { grid-template-columns: 1fr; }
+  footer .wrap { flex-direction: column; align-items: flex-start; gap: 12px; }
 }
