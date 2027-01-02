@@ -6,7 +6,7 @@ export default function Hero() {
           <div className="eyebrow">BOXSOL INDUSTRIES · INDIA</div>
           <h1>
             ENGINEERED TO <span>PROTECT.</span>
-            <br />BUILT TO PERFORM.
+            <br />BUILT&nbsp;&nbsp;&nbsp;TO PERFORM.
           </h1>
           <div style={{ height: "16px" }} />
           <p>
