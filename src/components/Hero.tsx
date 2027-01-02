@@ -8,6 +8,7 @@ export default function Hero() {
             ENGINEERED TO <span>PROTECT.</span>
             <br />BUILT TO PERFORM.
           </h1>
+          <div style={{ height: "16px" }} />
           <p>
             Premium stretch films for dependable load containment, product
             protection and packaging performance — manufactured in India for
