@@ -25,7 +25,7 @@ const management = [
   },
   {
     initials: "NK",
-    name: "Nikhil Kumar",
+    name: "Mr. Nikhil Kumar",
     role: "Quality & Manufacturing Supervisor",
     bio: "Responsible for quality assurance, product testing and coordination of international export enquiries.",
   },
