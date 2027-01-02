@@ -79,7 +79,7 @@ export default function Contact() {
             </div>
             <div className="contactline">
               <strong>Monthly manufacturing capacity</strong>
-              75 Tons Per Month
+              90 Tons Per Month
             </div>
           </div>
 

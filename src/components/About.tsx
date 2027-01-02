@@ -1,27 +1,15 @@
 const management = [
   {
     initials: "AK",
-    name: "Amit Kr. Sirohi",
+    name: "Mr. Amit Kr. Sirohi",
     role: "Chief Executive Officer",
     bio: "Leads the company's overall strategy, manufacturing vision and long-term growth across domestic and export markets.",
   },
   {
     initials: "NS",
     name: "Ms. Navdeep Sirohi",
-    role: "Operations Director",
+    role: "Managing Partner",
     bio: "Oversees daily manufacturing operations, production scheduling and supply chain coordination.",
-  },
-  {
-    initials: "AS",
-    name: "Amit Singh",
-    role: "Head of Manufacturing",
-    bio: "Manages the extrusion line, process engineering and ensures adherence to product specifications.",
-  },
-  {
-    initials: "NK",
-    name: "Nikhil Kumar",
-    role: "Quality & Manufacturing Supervisor",
-    bio: "Responsible for quality assurance, product testing and coordination of international export enquiries.",
   },
   {
     initials: "AD",
@@ -30,10 +18,16 @@ const management = [
     bio: "Handles B2B client relationships, new account development and domestic market outreach.",
   },
   {
-    initials: "DM",
-    name: "Digital Marketing Team",
+    initials: "GC",
+    name: "GraffitiCreation Team",
     role: "Digital Marketing",
     bio: "Drives brand visibility, online campaigns and digital outreach to connect Boxsol with buyers across domestic and international markets.",
+  },
+  {
+    initials: "NK",
+    name: "Nikhil Kumar",
+    role: "Quality & Manufacturing Supervisor",
+    bio: "Responsible for quality assurance, product testing and coordination of international export enquiries.",
   },
 ];
 

@@ -14,7 +14,6 @@ export default function Hero() {
             customers at home and across international markets.
           </p>
           <div className="hero-actions">
-            <a className="btn" href="#products">EXPLORE OUR PRODUCTS ↗</a>
             <a className="btn outline" href="#contact">TALK TO OUR TEAM</a>
           </div>
         </div>

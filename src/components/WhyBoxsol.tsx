@@ -2,7 +2,7 @@ const reasons = [
   { title: "Manufacturer focus", desc: "Direct communication around product requirements and supply planning." },
   { title: "Custom enquiries", desc: "Discuss tailored dimensions, formats and application requirements." },
   { title: "India + export", desc: "One point of contact for domestic and international business enquiries." },
-  { title: "Capacity visibility", desc: "Monthly manufacturing capacity stated clearly as 75 Tons Per Month." },
+  { title: "Capacity visibility", desc: "Monthly manufacturing capacity stated clearly as 90 Tons Per Month." },
 ];
 
 export default function WhyBoxsol() {

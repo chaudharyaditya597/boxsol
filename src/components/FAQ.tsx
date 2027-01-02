@@ -5,7 +5,7 @@ const faqs = [
   },
   {
     q: "What is the monthly manufacturing capacity?",
-    a: "The monthly manufacturing capacity is 75 Tons Per Month.",
+    a: "The monthly manufacturing capacity is 90 Tons Per Month.",
   },
   {
     q: "Can I request customised specifications?",
